@@ -8,7 +8,7 @@ category: research
 
 An implementation of **Conditional Flow Matching (CFM)** for generative image modelling on MNIST, developed as part of my bachelor's thesis at the Max Planck Institute for Intelligent Systems. The code is available on [GitHub](https://github.com/LuisBauer22/BA-Basic-functions).
 
-The core idea: train a neural network to learn a velocity field that transports samples from Gaussian noise ($$t=0$$) to the data distribution ($$t=1$$), then generate new images by integrating the learned ODE.
+The core idea: train a neural network to learn a velocity field that transports samples from Gaussian noise ($$t=0$$) to the data distribution ($$t=1$$), then generate new images by integrating the learned ODE. We investigated the effects of non-uniform time-sampling during training.
 
 ## Method
 
