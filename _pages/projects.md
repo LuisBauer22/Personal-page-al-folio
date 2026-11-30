@@ -4,7 +4,7 @@ title: projects
 permalink: /projects/
 description: Things I have built and worked on.
 nav: true
-nav_order: 1
+nav_order: 2
 display_categories: [research]
 horizontal: false
 ---
