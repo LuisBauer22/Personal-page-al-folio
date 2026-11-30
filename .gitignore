@@ -23,3 +23,6 @@ __pycache__/
 # private CV sources and full CV (contains address, phone, date of birth)
 _data/*.docx
 _data/*.pdf
+
+# local secrets, never commit
+_pages/token.md
