@@ -19,3 +19,7 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# private CV sources and full CV (contains address, phone, date of birth)
+_data/*.docx
+_data/*.pdf
