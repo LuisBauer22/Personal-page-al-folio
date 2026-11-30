@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 3
+sitemap: false
+---
+
+{% assign cv_pdf = '/assets/pdf/Luis_Bauer_CV.pdf' | relative_url %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CV – Luis Bauer</title>
+    <meta http-equiv="refresh" content="0; url={{ cv_pdf }}">
+    <script>
+      window.location.replace("{{ cv_pdf }}");
+    </script>
+  </head>
+  <body>
+    <p><a href="{{ cv_pdf }}">Open the CV (PDF)</a></p>
+  </body>
+</html>
